@@ -1,6 +1,6 @@
 https://twitter.com/.*
 https://www.instagram.com/.*
-https://www.youtube.com/embed/.*
+https://www\.youtube\.com/.*
 http://localhost:*
 https://.*\.jimdofree\.com/.*
 http://www\.sitemaps\.org/.*
